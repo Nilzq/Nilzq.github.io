@@ -120,34 +120,6 @@ a { color: inherit; text-decoration: none; }
 .video { max-width: var(--content); margin: 0 auto 40px; aspect-ratio: 16 / 9; }
 .video iframe { width: 100%; height: 100%; border: 0; }
 
-/* ---------- Contact ---------- */
-.contact-form {
-  max-width: 440px;
-  margin: 20px auto 60px;
-  font-family: Helvetica, Arial, sans-serif;
-  font-weight: 400;
-  color: #222;
-}
-.contact-form label { display: block; font-size: 12px; font-weight: 700; margin: 0 0 8px; }
-.contact-form label span { color: #e00; }
-.contact-form input,
-.contact-form textarea {
-  width: 100%;
-  font: 14px Helvetica, Arial, sans-serif;
-  padding: 9px 10px;
-  margin-bottom: 22px;
-  border: 1px solid #ddd;
-  border-radius: 2px;
-}
-.contact-form button {
-  font: 700 13px Helvetica, Arial, sans-serif;
-  padding: 10px 24px;
-  background: #fff;
-  border: 1px solid #555;
-  border-radius: 3px;
-  cursor: pointer;
-}
-.contact-form button:hover { background: #333; color: #fff; }
 
 /* ---------- Footer ---------- */
 .site-footer { text-align: center; padding: 60px 20px 50px; }
