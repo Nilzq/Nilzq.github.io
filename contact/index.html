@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Niels Van Damme</title>
+<meta name="description" content="Portfolio van Niels Van Damme: mechatronica- en engineeringprojecten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="../">Niels Van Damme</a>
+  <nav>
+    <a href="../">Projecten</a>
+    <a href="../contact/" class="active">Contact</a>
+  </nav>
+</header>
+<main class="project contact">
+<div class="project-header"><h1>Contact</h1></div>
+<!-- Vervang JOUW_FORM_ID door je eigen ID van https://formspree.io (gratis) -->
+<form class="contact-form" action="https://formspree.io/f/JOUW_FORM_ID" method="POST">
+  <label for="name">Name <span>*</span></label>
+  <input id="name" name="name" type="text" placeholder="Your Name..." required>
+  <label for="email">Email Address <span>*</span></label>
+  <input id="email" name="email" type="email" placeholder="Your Email Address..." required>
+  <label for="message">Message <span>*</span></label>
+  <textarea id="message" name="message" rows="6" placeholder="Your Message..." required></textarea>
+  <button type="submit">Submit</button>
+</form>
+</main>
+<footer class="site-footer">
+  <a href="#top" class="back-to-top">&uarr; Back to Top</a>
+</footer>
+<script src="../assets/lightbox.js"></script>
+</body>
+</html>
